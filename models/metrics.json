@@ -1,0 +1,44 @@
+{
+  "trained_at": "2026-12-11T18:50:05+00:00",
+  "features": {
+    "numeric": [
+      "age",
+      "budget_usd",
+      "duration_days",
+      "num_activities"
+    ],
+    "categorical": [
+      "season",
+      "traveler_type",
+      "interest",
+      "climate_pref"
+    ]
+  },
+  "classes": [
+    "Beach Resort",
+    "Historical City",
+    "Modern City",
+    "Nature & Mountains"
+  ],
+  "best_model": "logistic_regression",
+  "models": {
+    "logistic_regression": {
+      "cv_accuracy_mean": 0.8267,
+      "cv_accuracy_std": 0.0173,
+      "test_accuracy": 0.825,
+      "test_f1_macro": 0.8145
+    },
+    "random_forest": {
+      "cv_accuracy_mean": 0.8142,
+      "cv_accuracy_std": 0.0259,
+      "test_accuracy": 0.81,
+      "test_f1_macro": 0.8003
+    },
+    "gradient_boosting": {
+      "cv_accuracy_mean": 0.8067,
+      "cv_accuracy_std": 0.0135,
+      "test_accuracy": 0.82,
+      "test_f1_macro": 0.8089
+    }
+  }
+}

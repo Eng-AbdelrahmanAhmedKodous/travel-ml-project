@@ -1,0 +1,8 @@
+services:
+  travel-ml-api:
+    build: .
+    image: travel-ml-api:1.0
+    container_name: travel-ml-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
